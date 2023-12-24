@@ -1,4 +1,4 @@
-# Instructions for installing saucer on Ubuntu
+# Instructions for installing saucer on Ubuntu/Debian systems
 
 In the instructions below, include/exclude `sudo` as appropriate.
 
