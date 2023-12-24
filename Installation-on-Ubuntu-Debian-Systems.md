@@ -1,5 +1,7 @@
 # Instructions for installing saucer on Ubuntu
 
+In the instructions below, include/exclude `sudo` as appropriate.
+
 ## Dependencies
 
 1. Update your system:
