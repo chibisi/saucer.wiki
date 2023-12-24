@@ -1,14 +1,20 @@
+## Installing R
+
 1. Install R development and Rmath library
 
 ```sh
 dnf install R
 ```
 
+## Installing the LDC compiler
+
 2. Install the LDC compiler
 
 ```sh
 dnf install ldc
 ```
+
+## Install devtools in R
 
 3. Install devtools dependencies
 
@@ -22,11 +28,15 @@ Now install `devtools` in R
 install.packages("devtools")
 ```
 
+## Install saucer
+
 Then install `saucer`:
 
 ```r
 devtools::install_github("chibisi/saucer", ref = "main")
 ```
+
+## Check the installation works
 
 Run the `Hello World` test compilation in R:
 
@@ -47,6 +57,8 @@ Then run the example.
 ```r
 helloWorld()
 ```
+
+## Possible `ld` issue encountered on Fedora
 
 In some installations `ld` can not find the respective R DLL (`.so`) file so it must be manually symbolically linked using something like:
 
