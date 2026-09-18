@@ -16,16 +16,16 @@ sudo apt update
 sudo apt-get install r-base-dev r-mathlib
 ```
 
-3. You may need to install `devtools` if it is not already on your system. It has depenencies
+3. You may need to install `remotes` if it is not already on your system. It has dependencies
 
 ```sh
 sudo apt-get install libcurl4-openssl-dev libssl-dev libfontconfig1-dev libxml2-dev libharfbuzz-dev libfribidi-dev libfreetype6-dev libpng-dev libtiff5-dev libjpeg-dev
 ```
-then install devtools in R
+then install remotes in R
 
 ```r
 # Install from main branch
-install.packages("devtools")
+install.packages("remotes")
 ```
 
 
@@ -87,7 +87,7 @@ You can also delete the `.tar.xz` file since it will no longer be required.
 
 ```r
 # Install from main branch
-devtools::install_github("chibisi/saucer", ref = "main")
+remotes::install_github("chibisi/saucer", ref = "main")
 ```
 
 7. Run the "Hello World" example:
